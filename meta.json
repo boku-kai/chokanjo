@@ -1,0 +1,33 @@
+{
+ "id": "w263",
+ "repo": "chokanjo",
+ "repository": "https://github.com/boku-kai/chokanjo",
+ "title": "張翰帖",
+ "writer": "欧陽詢",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 91,
+  "books": [
+   {
+    "book": "張翰帖 (1947 年の複製)",
+    "year": "1947",
+    "source": "https://dl.ndl.go.jp/pid/1140492",
+    "holder": "国立国会図書館",
+    "count": 91,
+    "scripts": {
+     "行書": 91
+    }
+   }
+  ]
+ }
+}
